@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swati Jana — Frontend Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="nav">
+    <div class="container">
+      <a class="logo">Swati Jana</a>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Hello — I’m <span class="accent">Swati Jana</span></h1>
+          <p class="lead">Frontend Developer • Python & ML Enthusiast • Building creative user interfaces</p>
+          <div class="cta-row">
+            <a href="#projects" class="btn primary">See Projects</a>
+            <a href="#contact" class="btn">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <div class="photo-frame">
+            <img src="profile.jpg" alt="Swati Jana" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>I’m a Computer Science Engineering student with a passion for building interactive and responsive web applications. I have hands-on experience in internships and enjoy learning modern technologies like React and Machine Learning.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skill-list">
+          <div class="skill"><h4>HTML / CSS / JS</h4><div class="bar"><div class="fill" data-width="95%"></div></div></div>
+          <div class="skill"><h4>React.js</h4><div class="bar"><div class="fill" data-width="85%"></div></div></div>
+          <div class="skill"><h4>Python & ML</h4><div class="bar"><div class="fill" data-width="75%"></div></div></div>
+          <div class="skill"><h4>Cyber Security</h4><div class="bar"><div class="fill" data-width="65%"></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="grid">
+          <div class="project-card">
+            <h3>Employee Management System</h3>
+            <p>React-based CRUD app for managing employees efficiently.</p>
+          </div>
+          <div class="project-card">
+            <h3>Digital Clock</h3>
+            <p>Simple Python GUI project showing live digital time.</p>
+          </div>
+          <div class="project-card">
+            <h3>Accept Payment App</h3>
+            <p>Python-based application for handling payment logic and validation.</p>
+          </div>
+          <div class="project-card">
+            <h3>Storytelling Game</h3>
+            <p>A fun storytelling game showcasing logic & creativity.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container contact-grid">
+        <div>
+          <h2>Contact</h2>
+          <p>If you’d like to connect or collaborate, feel free to reach out!</p>
+          <ul class="contact-list">
+            <li>Email: <strong>swatijana938@gmail.com</strong></li>
+            <li>Phone: <strong>+91 93399 57343</strong></li>
+            <li>LinkedIn: <a href="https://www.linkedin.com/in/swati-jana-2896a2339" target="_blank">Swati Jana</a></li>
+          </ul>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <input type="text" placeholder="Your name" required />
+          <input type="email" placeholder="Your email" required />
+          <textarea rows="6" placeholder="Your message..." required></textarea>
+          <button type="submit" class="btn primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Swati Jana • Frontend Developer</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
